@@ -1,0 +1,12 @@
+{
+  "name": "roguard-noc-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node --test src/app/workspace.test.js src/app/roleRouting.test.js src/components/StatusBadge.test.js src/features/auth/authValidation.test.js src/features/auth/mockAuthAdapter.test.js src/features/topology/topologyDataSource.test.js src/features/topology/editor/validation/diagram.test.js"
+  }
+}
